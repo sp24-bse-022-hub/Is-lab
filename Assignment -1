@@ -1,0 +1,54 @@
+# TASK 1
+list1 = []
+list2 = []
+count = int(input("How many numbers do you want to add in list? 3 or 5 "))
+for i in range(count):
+    element = int(input(f"Enter element {i+1}: "))
+    list1.append(element)
+count1 = int(input("How many numbers do you want to add in list? 3 or 5 "))
+for i in range(count1):
+    element1 = int(input(f"Enter element {i+1}: "))
+    list2.append(element1)
+merged_list = list1 + list2
+print("\nUnsorted output: ", merged_list)
+merged_list.sort()
+print("Sorted output: ", merged_list)
+
+# TASK 2
+print("\nSmallest Number is: ", merged_list[0])
+print("Largest Number is: ", merged_list[-1])
+
+# TASK 3
+birthdays = {
+    "Ahmed Ali": "06/20/1999",
+    "Sana Khan": "02/12/2001",
+    "Ali Hassan": "08/25/2002"
+}
+print("\nWelcome to the birthday dictionary. We know the birthdays of: ")
+print("1. Ahmed Ali", "2. Sana Khan", "3. Ali Hassan")
+c = int(input("Enter your choice: "))
+if c == 1:
+    print("Birthday of Ahmed is: ", birthdays["Ahmed Ali"])
+elif c == 2:
+    print("Birthday of Sana is: ", birthdays["Sana Khan"])
+elif c == 3:
+    print("Birthday of Ali is: ", birthdays["Ali Hassan"])
+
+# TASK 4
+employee = {
+    "Name": "Sara Ali",
+    "Age": "25",
+    "Salary": "200,000",
+    "City": "Lahore"
+}
+print("\nWelcome to the Employee details dictionary.")
+print("1. Name", "2. Age", "3. Salary", "4. City")
+c = int(input("Enter your choice: "))
+if c == 1:
+    print(employee["Name"])
+elif c == 2:
+    print(employee["Age"])
+elif c == 3:
+    print(employee["Salary"])
+elif c == 4:
+    print(employee["City"])
